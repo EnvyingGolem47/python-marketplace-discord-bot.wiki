@@ -1,4 +1,4 @@
-# THIS PROCESS IS REQUIRED TO HAVE BEEN DONE BEFORE STARTING THE BOT
+# Discord Setup Steps:
 
 1. Create a Bot in the **Discord Developer Portal**
    1. REMEMBER TO **SAVE ITS TOKEN**
