@@ -7,7 +7,7 @@
 2. Create a blank Discord Server
 
 
-3. Use this premade template: <insert this later> (sorry!)
+3. Use this premade template: *insert this later* (sorry!)
    1. If not using a template, read all of the required stuff on this page.
 
     
