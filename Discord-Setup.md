@@ -73,6 +73,7 @@
 
 - A channel for your shop transcripts *(This name doesn't matter, it's ID does)*
 
+- ( ONLY IF `"sftp_hostname"` is set to `DISCORD` ) : A channel to store your shop images in
 
 ## <u>Required Roles:</u>
 

@@ -1,3 +1,5 @@
+This page goes over an example of how the Bot walks itself through the shop creation process. I designed it so that it could pick itself up from where it left off if something major broke. All you would need to do is delete & resend your message / re-add your reaction.
+
 ### <u>Expected response types</u>:
 - **"MESSAGE"** - Expects a message response
 
